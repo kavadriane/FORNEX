@@ -1,0 +1,17 @@
+bin/
+*.class
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+*.db-wal
+*.db-shm
+jdk-*/
+.env
+.env.*
+!.env.example
+*.log
+.idea/
+.vscode/
+db.properties
+reports/
+src/com/fornex/ui/panels/*.backup
